@@ -1,0 +1,30 @@
+:root { --tinta: #18242f; --suave: #5a6875; --linha: #d6dde3; --azul: #1d5fa8; }
+* { box-sizing: border-box; }
+body { margin: 0; background: #f6f8f9; color: var(--tinta); font: 16px/1.5 system-ui, sans-serif; }
+main { max-width: 1040px; margin: 0 auto; padding: 40px 20px; }
+h1 { margin: 0; font-size: clamp(26px, 4vw, 36px); letter-spacing: -0.02em; line-height: 1.15; }
+header p { margin: 8px 0 28px; color: var(--suave); }
+form { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 16px; padding-bottom: 28px; border-bottom: 1px solid var(--linha); }
+label { display: grid; gap: 6px; font-size: 14px; font-weight: 600; }
+input, select { width: 100%; height: 42px; padding: 0 12px; border: 1px solid #aeb9c3; border-radius: 6px; background: #fff; color: inherit; font: 16px system-ui, sans-serif; }
+.campo { position: relative; }
+.campo input { padding-right: 40px; }
+.campo i { position: absolute; right: 12px; top: 9px; color: var(--suave); font-style: normal; font-weight: 400; pointer-events: none; }
+input[type='number'] { appearance: textfield; -moz-appearance: textfield; }
+input::-webkit-inner-spin-button { display: none; }
+:focus-visible { outline: 3px solid #8dbbe8; outline-offset: 1px; }
+.erro { padding: 12px 16px; border-radius: 6px; background: #fdecea; color: #8c1d13; }
+.conclusao { max-width: 62ch; margin: 28px 0; font-size: 20px; }
+.legenda { display: flex; flex-wrap: wrap; gap: 6px 20px; margin: 0 0 20px; padding: 0; list-style: none; font-size: 14px; }
+.legenda b { display: inline-block; width: 12px; height: 12px; margin-right: 7px; border-radius: 2px; }
+.grafico { display: flex; align-items: flex-end; gap: clamp(4px, 1.5vw, 18px); min-height: 280px; }
+.coluna { flex: 1; min-width: 0; text-align: center; font-size: clamp(10px, 1.6vw, 14px); font-variant-numeric: tabular-nums; }
+.barra { display: flex; flex-direction: column-reverse; margin: 4px 0 6px; overflow: hidden; border-radius: 4px 4px 0 0; }
+.barra > div { flex-basis: 0; }
+.tabela { margin-top: 32px; overflow-x: auto; }
+table { width: 100%; border-collapse: collapse; font-size: 15px; font-variant-numeric: tabular-nums; white-space: nowrap; }
+th, td { padding: 10px 12px; border-bottom: 1px solid var(--linha); text-align: right; }
+th:first-child { text-align: left; }
+thead th { color: var(--suave); font-size: 13px; }
+td:nth-last-child(-n + 2) { font-weight: 600; }
+footer { max-width: 75ch; margin-top: 28px; color: var(--suave); font-size: 14px; }
